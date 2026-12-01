@@ -1,4 +1,10 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
+:root {
+  --backgroung-image: url(../images/cover-image-dark.png);
+  --accent-color: #ff0070;
+  --title-color: #DB00FF;
+  --subtitle-color: #000028;
+  --text-color: #F1B2CE;
+  --shadow-color: #ff0070;
+  --substrate-color: #ff0070;
+  --font: "IBM Plex Mono", "Courier New", monospace;
+}
